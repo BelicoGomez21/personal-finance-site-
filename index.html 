@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Personal Finance Guide</title>
+
+<!-- Icons -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        background: linear-gradient(135deg, #1e90ff, #00c6ff);
+        color: #333;
+    }
+
+    header {
+        text-align: center;
+        padding: 40px;
+        color: white;
+        animation: fadeIn 2s ease-in;
+    }
+
+    nav {
+        background: rgba(0,0,0,0.7);
+        padding: 12px;
+        text-align: center;
+        position: sticky;
+        top: 0;
+    }
+
+    nav a {
+        color: white;
+        margin: 0 15px;
+        text-decoration: none;
+        font-weight: bold;
+        transition: 0.3s;
+    }
+
+    nav a:hover {
+        color: #00c6ff;
+        transform: scale(1.1);
+    }
+
+    section {
+        background: white;
+        margin: 30px;
+        padding: 25px;
+        border-radius: 15px;
+        box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+        animation: slideUp 1s ease;
+        transition: transform 0.3s;
+    }
+
+    section:hover {
+        transform: translateY(-5px);
+    }
+
+    h2 {
+        color: #1e90ff;
+    }
+
+    .icon {
+        font-size: 30px;
+        margin-right: 10px;
+        color: #1e90ff;
+    }
+
+    /* Animations */
+    @keyframes fadeIn {
+        from {opacity: 0;}
+        to {opacity: 1;}
+    }
+
+    @keyframes slideUp {
+        from {
+            opacity: 0;
+            transform: translateY(50px);
+        }
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1><i class="fas fa-coins"></i> Personal Finance Guide</h1>
+    <p>By Alian Gomez</p>
+</header>
+
+<nav>
+    <a href="#behavioral">Behavioral</a>
+    <a href="#banking">Banking</a>
+    <a href="#taxes">Taxes</a>
+    <a href="#careers">Careers</a>
+    <a href="#investments">Investments</a>
+</nav>
+
+<section id="behavioral">
+    <h2><i class="fas fa-brain icon"></i>Behavioral Economics</h2>
+    <p>Behavioral economics shows how outside influences like peers and social media affect saving decisions. People often spend money to fit in or follow trends.</p>
+    <p>To avoid this, automate savings, set goals, and reduce exposure to ads and impulse buying triggers.</p>
+</section>
+
+<section id="banking">
+    <h2><i class="fas fa-university icon"></i>Banking</h2>
+    <p>Checking accounts are for spending, while savings accounts are for storing money and earning interest.</p>
+    <p>Avoid fees by monitoring your balance and avoiding overdrafts. Build an emergency fund of 3–6 months of expenses.</p>
+</section>
+
+<section id="taxes">
+    <h2><i class="fas fa-file-invoice-dollar icon"></i>Taxes</h2>
+    <p>Gross pay is before taxes, net pay is after taxes. Forms like W-2 and 1040 are used to file taxes.</p>
+    <p>Filing depends on income and age.</p>
+</section>
+
+<section id="careers">
+    <h2><i class="fas fa-briefcase icon"></i>Careers</h2>
+    <p>A good resume shows your skills and achievements. Research employers and ask about growth opportunities.</p>
+    <p>Personality tests can help find careers that match your interests.</p>
+</section>
+
+<section id="investments">
+    <h2><i class="fas fa-chart-line icon"></i>Investments</h2>
+    <p>Start investing early with small amounts and consider index funds to reduce risk.</p>
+    <p>Long-term investing is safer and helps money grow over time.</p>
+</section>
+
+</body>
+</html>
